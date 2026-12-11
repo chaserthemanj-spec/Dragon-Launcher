@@ -7,7 +7,7 @@
   "license": "MIT",
   "scripts": {
     "start": "electron .",
-    "dist:win": "electron-builder --win nsis --publish always"
+  "dist:win": "electron-builder --win nsis"
   },
   "devDependencies": {
     "electron": "^35.0.0",
